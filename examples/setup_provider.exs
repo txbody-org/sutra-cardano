@@ -9,13 +9,6 @@ case provider_env do
     Application.put_env(:sutra, :provider, Sutra.Provider.Blockfrost)
     Application.put_env(:sutra, :blockfrost, project_id: project_id, network: network)
 
-  "maestro" ->
-    api_key = System.get_env("MAESTRO_API_KEY")
-    network = System.get_env("MAESTRO_NETWORK", "preprod") |> String.to_atom()
-
-    Application.put_env(:sutra, :provider, Sutra.Provider.Maestro)
-    Application.put_env(:sutra, :maestro, api_key: api_key, network: network)
-
   "koios" ->
     api_key = System.get_env("KOIOS_API_KEY")
     network = System.get_env("KOIOS_NETWORK", "preprod") |> String.to_atom()

@@ -46,7 +46,6 @@ submit_tx(signed_tx)
 Sutra SDK supports multiple providers for interacting with the Cardano blockchain:
 
 - **Blockfrost**
-- **Maestro**
 - **Koios**
 - **Yaci DevKit** (Local Development)
 - **Kupo / Ogmios**

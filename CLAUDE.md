@@ -46,7 +46,7 @@ A macro-heavy system mapping Elixir structs to Plutus Data (Constr) encodings. W
 Parses Aiken CIP-57 `blueprint.json` and generates typed Elixir modules. Driven by the `mix sutra.blueprint.gen` task (`lib/mix/tasks/sutra.blueprint.gen.ex`); `blueprint/parser.ex` + `blueprint/code_generator.ex` do the work.
 
 ### Providers (`lib/sutra/provider.ex` + `lib/sutra/provider/`)
-`Sutra.Provider` is a behaviour for fetching chain data (UTxOs, protocol params) and submitting txs. Implementations: `blockfrost/`, `maestro/`, `koios/`, `kupogmios/` (Kupo+Ogmios), and `yaci/` (local dev). Each has a paired `client.ex` (HTTP) and provider module. Select via `use_provider(builder, Provider)` or `config :sutra, :provider, Sutra.Provider.Yaci`.
+`Sutra.Provider` is a behaviour for fetching chain data (UTxOs, protocol params) and submitting txs. Implementations: `blockfrost/`, `koios/`, `kupogmios/` (Kupo+Ogmios), and `yaci/` (local dev). Each has a paired `client.ex` (HTTP) and provider module. Select via `use_provider(builder, Provider)` or `config :sutra, :provider, Sutra.Provider.Yaci`.
 
 ### UPLC / Rust NIF (`lib/sutra/uplc.ex` + `native/sutra_uplc/`)
 `Sutra.Uplc` is the interface to the Rust-based UPLC evaluator used for phase-2 validation and script execution-cost estimation. Changes to `native/sutra_uplc` (a Cargo crate) recompile as part of `mix compile`.

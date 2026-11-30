@@ -24,19 +24,6 @@ alias Sutra.Provider.Blockfrost
 # Create a client explicitly if needed, or rely on global config
 ```
 
-## Maestro
-
-Maestro provides high-fidelity blockchain data access.
-
-### Configuration
-
-```elixir
-config :sutra, :maestro,
-    api_key: System.get_env("MAESTRO_API_KEY"),
-    network: :preprod, # or :mainnet, :preview
-    base_url: nil # Optional override
-```
-
 ## KupoOgmios
 
 For self-hosted or local setups using Kupo and Ogmios.
@@ -78,7 +65,7 @@ To use a specific provider globally, you can set the `:provider` key in your con
 
 ```elixir
 config :sutra, :provider, Sutra.Provider.Blockfrost 
-# or Sutra.Provider.Maestro, etc.
+# or Sutra.Provider.Koios, etc.
 ```
 
 Or configure separate fetcher and submitter:
@@ -86,5 +73,5 @@ Or configure separate fetcher and submitter:
 ```elixir
 config :sutra, :provider,
   fetch_with: Sutra.Provider.Blockfrost,
-  submit_with: Sutra.Provider.Maestro
+  submit_with: Sutra.Provider.Koios
 ```

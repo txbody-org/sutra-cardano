@@ -7,7 +7,7 @@ defmodule Sutra do
   ## Key Features
 
   *   **Composable API**: Build transactions step-by-step using a pipeline-based approach.
-  *   **Provider Agnostic**: Works seamlessly with different providers (Blockfrost, Kupo/Ogmios, Maestro).
+  *   **Provider Agnostic**: Works seamlessly with different providers (Blockfrost, Kupo/Ogmios).
   *   **Plutus Support**: First-class support for Plutus scripts (V1, V2, V3), inline datums, and referencing scripts.
 
   ## Getting Started

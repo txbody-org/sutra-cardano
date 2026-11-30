@@ -114,7 +114,7 @@ defmodule Sutra.Cardano.Transaction.TxBuilder do
   @doc """
   Toggles runtime UPLC script evaluation by the provider during transaction building.
 
-  When set to `true`, the builder will send the transaction to the configured provider (e.g., Blockfrost, Maestro)
+  When set to `true`, the builder will send the transaction to the configured provider (e.g., Blockfrost)
   to evaluate script execution units (ExUnits) and validate script logic before finalizing the transaction.
 
   This is highly recommended for transactions involving Plutus scripts to ensure they will pass on-chain validation
